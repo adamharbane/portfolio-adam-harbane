@@ -1,0 +1,105 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Apprentice Developer at Acensi",
+    "title": "Hi I'm Adam",
+    "surname": "HARBANE",
+    "description": "A full-stack developer building modern, scalable web applications with a focus on performance and user experience.",
+    "showWork": "Show my work",
+    "contactMe": "Contact me"
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "Get to know my journey and expertise",
+    "description1": "Currently working as an",
+    "description1Bold": "Apprentice Developer at Acensi",
+    "description1End": ", I'm combining academic learning with real-world experience to build innovative solutions that make a difference. I lead two internal projects, managing teams and delivering production-ready applications.",
+    "description2": "My passion lies in crafting modern, scalable web applications that deliver exceptional user experiences. I specialize in full-stack development with React, Next.js, and Node.js, with a strong focus on performance optimization, clean architecture, and maintainable code. I'm experienced in both SQL and NoSQL databases, RESTful API design, and modern DevOps practices.",
+    "description3": "Beyond coding, I'm passionate about continuously learning and contributing to code reviews. I believe in writing code that's not just functional, but elegant, efficient, and well-documented. When I'm not at my computer, you'll find me exploring new frameworks and staying up-to-date with the latest web development trends.",
+    "technologies": "Core Technologies",
+    "stats": {
+      "projects": "Projects Completed",
+      "technologies": "Technologies",
+      "years": "Years Experience",
+      "learning": "Always learning, always building"
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "My professional journey",
+    "acensi": {
+      "position": "Full Stack Developer",
+      "type": "Apprenticeship",
+      "period": "September 2024 - Present",
+      "description": "Leading two internal projects as team lead, responsible for application maintenance and development. Managing the full lifecycle of web applications from conception to deployment, ensuring code quality and best practices."
+    },
+    "heycharles": {
+      "position": "Developer Intern",
+      "type": "Internship",
+      "period": "June 2024 - August 2024",
+      "description": "Led a team of interns to develop a web application for managing vacation rental properties. Responsible for project coordination, code reviews, and mentoring junior developers while building a platform to list and manage rental accommodations."
+    },
+    "technologies": "Technologies"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "My technical expertise",
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Some of my recent work",
+    "desk": {
+      "title": "Digital Desk Solution",
+      "description": "Full-stack web application for managing office desks and equipment. Features include real-time equipment tracking, assignment workflows, return management, and automated notifications. Built with React, Next.js, TypeScript, and Node.js with PostgreSQL database. Implemented role-based access control, responsive design, and RESTful API architecture."
+    },
+    "tv": {
+      "title": "TV Management Back Office",
+      "description": "Enterprise back office platform for centralized TV content management across all company locations. Enables the communication team to schedule, broadcast, and manage multimedia content remotely. Features include content scheduling, real-time broadcasting, multi-location management, and analytics dashboard. Built with React, Next.js, TypeScript, and Node.js."
+    },
+    "carpooling": {
+      "title": "Carpooling App",
+      "description": "Real-time carpooling platform connecting drivers and passengers. Features include route matching, real-time chat, payment integration, rating system, and push notifications. Implemented geolocation services, secure authentication, and responsive mobile-first design. Built with React, JavaScript, and RESTful APIs."
+    },
+    "concierge": {
+      "title": "Concierge Rental Platform",
+      "description": "Multi-platform property management system for vacation rentals. Features include property listing synchronization across multiple platforms (Airbnb, Booking.com), automated calendar management, booking coordination, and revenue tracking. Implemented OAuth integrations, webhook handlers, and automated email notifications. Built with React, Node.js, MongoDB, and Express during internship."
+    },
+    "viewProject": "View project",
+    "leadDeveloper": "Lead Developer",
+    "developer": "Developer",
+    "internDeveloper": "Intern Developer"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Have a project idea? Don't hesitate to contact me",
+    "information": "Information",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "your@email.com",
+    "message": "Message",
+    "messagePlaceholder": "Your message...",
+    "send": "Send message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!"
+  },
+  "footer": {
+    "description": "Apprentice Developer at Acensi",
+    "navigation": "Navigation",
+    "social": "Social",
+    "rights": "All rights reserved"
+  }
+}
+

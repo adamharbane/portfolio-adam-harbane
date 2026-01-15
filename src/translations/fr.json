@@ -1,0 +1,105 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "experience": "Expérience",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Alternant Développeur chez Acensi",
+    "title": "Salut, je suis Adam",
+    "surname": "HARBANE",
+    "description": "Développeur full-stack créant des applications web modernes et évolutives avec un focus sur la performance et l'expérience utilisateur.",
+    "showWork": "Voir mes projets",
+    "contactMe": "Me contacter"
+  },
+  "about": {
+    "title": "À propos",
+    "subtitle": "Découvrez mon parcours et mes compétences",
+    "description1": "Actuellement",
+    "description1Bold": "alternant développeur chez Acensi",
+    "description1End": ", je combine apprentissage académique et expérience pratique pour créer des solutions innovantes qui font la différence. Je dirige deux projets internes, gérant des équipes et livrant des applications prêtes pour la production.",
+    "description2": "Ma passion réside dans la création d'applications web modernes et évolutives qui offrent des expériences utilisateur exceptionnelles. Je me spécialise dans le développement full-stack avec React, Next.js et Node.js, avec un fort accent sur l'optimisation des performances, l'architecture propre et le code maintenable. Je suis expérimenté avec les bases de données SQL et NoSQL, la conception d'API RESTful et les pratiques DevOps modernes.",
+    "description3": "Au-delà du code, je suis passionné par l'apprentissage continu et la contribution aux revues de code. Je crois en l'écriture de code qui n'est pas seulement fonctionnel, mais élégant, efficace et bien documenté. Quand je ne suis pas devant mon ordinateur, vous me trouverez en train d'explorer de nouveaux frameworks et de me tenir au courant des dernières tendances du développement web.",
+    "technologies": "Technologies principales",
+    "stats": {
+      "projects": "Projets réalisés",
+      "technologies": "Technologies",
+      "years": "Années d'expérience",
+      "learning": "Toujours en apprentissage, toujours en construction"
+    }
+  },
+  "experience": {
+    "title": "Expérience",
+    "subtitle": "Mon parcours professionnel",
+    "acensi": {
+      "position": "Développeur Full Stack",
+      "type": "Alternance",
+      "period": "Septembre 2024 - Présent",
+      "description": "Lead sur deux projets internes en tant que chef d'équipe, responsable de la maintenance et du développement des applications. Gestion du cycle de vie complet des applications web de la conception au déploiement, en veillant à la qualité du code et aux meilleures pratiques."
+    },
+    "heycharles": {
+      "position": "Stagiaire Développeur",
+      "type": "Stage",
+      "period": "Juin 2024 - Août 2024",
+      "description": "Encadré une équipe de stagiaires pour développer une application web de gestion de locations de vacances. Responsable de la coordination du projet, des revues de code et du mentorat des développeurs juniors tout en construisant une plateforme pour lister et gérer les hébergements locatifs."
+    },
+    "technologies": "Technologies"
+  },
+  "skills": {
+    "title": "Compétences",
+    "subtitle": "Mes expertises techniques",
+    "levels": {
+      "beginner": "Débutant",
+      "intermediate": "Intermédiaire",
+      "advanced": "Avancé"
+    }
+  },
+  "projects": {
+    "title": "Projets",
+    "subtitle": "Quelques-uns de mes projets récents",
+    "desk": {
+      "title": "Solution Numérique pour Desks",
+      "description": "Application web full-stack pour la gestion des bureaux et du matériel. Fonctionnalités : suivi en temps réel du matériel, workflows d'attribution, gestion des retours, et notifications automatisées. Construite avec React, Next.js, TypeScript et Node.js avec base de données PostgreSQL. Implémentation du contrôle d'accès basé sur les rôles, design responsive et architecture API RESTful."
+    },
+    "tv": {
+      "title": "Back Office de Gestion des TV",
+      "description": "Plateforme back office d'entreprise pour la gestion centralisée du contenu TV sur tous les sites de l'entreprise. Permet à l'équipe de communication de programmer, diffuser et gérer le contenu multimédia à distance. Fonctionnalités : planification de contenu, diffusion en temps réel, gestion multi-sites et tableau de bord analytique. Construite avec React, Next.js, TypeScript et Node.js."
+    },
+    "carpooling": {
+      "title": "Application de Covoiturage",
+      "description": "Plateforme de covoiturage en temps réel connectant conducteurs et passagers. Fonctionnalités : appariement d'itinéraires, chat en temps réel, intégration de paiement, système de notation et notifications push. Implémentation de services de géolocalisation, authentification sécurisée et design mobile-first responsive. Construite avec React, JavaScript et APIs RESTful."
+    },
+    "concierge": {
+      "title": "Plateforme de Location Conciergerie",
+      "description": "Système de gestion immobilière multi-plateformes pour locations de vacances. Fonctionnalités : synchronisation des annonces sur plusieurs plateformes (Airbnb, Booking.com), gestion automatisée des calendriers, coordination des réservations et suivi des revenus. Implémentation d'intégrations OAuth, gestionnaires de webhooks et notifications email automatisées. Construite avec React, Node.js, MongoDB et Express lors d'un stage."
+    },
+    "viewProject": "Voir le projet",
+    "leadDeveloper": "Chef de Projet",
+    "developer": "Développeur",
+    "internDeveloper": "Stagiaire Développeur"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Une idée de projet ? N'hésitez pas à me contacter",
+    "information": "Informations",
+    "name": "Nom",
+    "namePlaceholder": "Votre nom",
+    "email": "Email",
+    "emailPlaceholder": "votre@email.com",
+    "message": "Message",
+    "messagePlaceholder": "Votre message...",
+    "send": "Envoyer le message",
+    "sending": "Envoi...",
+    "success": "Message envoyé avec succès !"
+  },
+  "footer": {
+    "description": "Alternant Développeur chez Acensi",
+    "navigation": "Navigation",
+    "social": "Réseaux",
+    "rights": "Tous droits réservés"
+  }
+}
+
