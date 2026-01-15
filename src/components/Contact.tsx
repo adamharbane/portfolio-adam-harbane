@@ -97,13 +97,13 @@ export default function Contact() {
                   icon: 'linkedin', 
                   label: 'LinkedIn', 
                   value: 'linkedin.com/in/adam-harbane',
-                  href: 'https://linkedin.com/in/adam-harbane'
+                  href: 'https://www.linkedin.com/in/adam-harbane/'
                 },
                 { 
                   icon: 'github', 
                   label: 'GitHub', 
-                  value: 'github.com/adam-harbane',
-                  href: 'https://github.com/adam-harbane'
+                  value: 'github.com/adamharbane',
+                  href: 'https://github.com/adamharbane'
                 },
               ].map((item) => (
                 <a

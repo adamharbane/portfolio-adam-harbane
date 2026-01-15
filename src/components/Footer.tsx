@@ -68,7 +68,7 @@ export default function Footer() {
                 <span className="text-lg">📧</span>
               </a>
               <a
-                href="https://linkedin.com/in/adam-harbane"
+                href="https://www.linkedin.com/in/adam-harbane/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-slate-900 border border-slate-800 rounded-lg flex items-center justify-center hover:border-slate-700 transition-colors"
@@ -77,7 +77,7 @@ export default function Footer() {
                 <LinkedInIcon className="w-5 h-5 text-white" />
               </a>
               <a
-                href="https://github.com/adam-harbane"
+                href="https://github.com/adamharbane"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-slate-900 border border-slate-800 rounded-lg flex items-center justify-center hover:border-slate-700 transition-colors"
