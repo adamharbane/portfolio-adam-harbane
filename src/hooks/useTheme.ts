@@ -8,12 +8,10 @@ export function useTheme() {
 
   useEffect(() => {
     setMounted(true);
-    // Vérifier localStorage ou utiliser dark par défaut
     const savedTheme = localStorage.getItem('theme') as 'dark' | 'light' | null;
     const initialTheme = savedTheme || 'dark';
     setTheme(initialTheme);
     
-    // Appliquer le thème immédiatement
     const root = document.documentElement;
     if (initialTheme === 'dark') {
       root.classList.add('dark');

@@ -17,16 +17,14 @@ export default function Navigation() {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
       
-      // Don't update active section if we're programmatically scrolling
       if (isScrollingRef.current) {
         return;
       }
       
       const sections = ['home', 'about', 'experience', 'skills', 'projects', 'contact'];
       const scrollPosition = window.scrollY;
-      const offset = 150; // Offset for navbar
+      const offset = 150;
       
-      // Find the section that is currently in view
       let current = 'home';
       for (let i = sections.length - 1; i >= 0; i--) {
         const element = document.getElementById(sections[i]);
@@ -41,14 +39,13 @@ export default function Navigation() {
       setActiveSection(current);
     };
 
-    // Debounce scroll handler
     const debouncedHandleScroll = () => {
       clearTimeout(scrollTimeout);
       scrollTimeout = setTimeout(handleScroll, 50);
     };
 
     window.addEventListener('scroll', debouncedHandleScroll, { passive: true });
-    handleScroll(); // Call once to set initial state
+    handleScroll();
     return () => {
       window.removeEventListener('scroll', debouncedHandleScroll);
       clearTimeout(scrollTimeout);
@@ -62,7 +59,6 @@ export default function Navigation() {
       setActiveSection(id);
       isScrollingRef.current = true;
       
-      // Calculate offset for fixed navbar
       const offset = 80;
       const elementPosition = element.offsetTop;
       const offsetPosition = elementPosition - offset;
@@ -72,7 +68,6 @@ export default function Navigation() {
         behavior: 'smooth'
       });
 
-      // Re-enable scroll detection after scroll completes
       setTimeout(() => {
         isScrollingRef.current = false;
         setActiveSection(id);
@@ -99,7 +94,6 @@ export default function Navigation() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          {/* Logo */}
           <button
             onClick={() => scrollToSection('home')}
             className="text-2xl font-black text-white tracking-tight hover:text-blue-400 transition-colors duration-300"
@@ -109,7 +103,6 @@ export default function Navigation() {
             </span>
           </button>
 
-          {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-1">
             {navItems.map((item) => (
               <button
@@ -131,7 +124,6 @@ export default function Navigation() {
             <LanguageToggle />
           </div>
 
-          {/* Mobile Menu Button and Language Toggle */}
           <div className="md:hidden flex items-center gap-2">
             <LanguageToggle />
             <button
@@ -158,7 +150,6 @@ export default function Navigation() {
           </div>
         </div>
 
-        {/* Mobile Menu */}
         <div
           className={`md:hidden overflow-hidden transition-all duration-300 ${
             isMobileMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'

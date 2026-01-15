@@ -31,21 +31,17 @@ export default function Experience() {
       id="experience"
       className="py-32 bg-[#0a0a0a] relative overflow-hidden"
     >
-      {/* Background effects */}
       <div className="absolute inset-0">
         <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-blue-950/25 via-purple-950/15 to-indigo-950/25"></div>
         
-        {/* Animated orbs */}
         <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-500/15 rounded-full blur-3xl animate-blob"></div>
         <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-indigo-500/15 rounded-full blur-3xl animate-blob animation-delay-2000"></div>
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-purple-500/12 rounded-full blur-3xl animate-blob animation-delay-4000"></div>
         
-        {/* Additional animated elements */}
         <div className="absolute top-20 right-20 w-40 h-40 bg-cyan-500/12 rounded-full blur-2xl animate-pulse"></div>
         <div className="absolute bottom-20 left-20 w-40 h-40 bg-pink-500/12 rounded-full blur-2xl animate-pulse animation-delay-2000"></div>
       </div>
 
-      {/* Animated grid pattern */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff06_1px,transparent_1px),linear-gradient(to_bottom,#ffffff06_1px,transparent_1px)] bg-[size:24px_24px]"></div>
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">

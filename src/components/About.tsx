@@ -20,21 +20,17 @@ export default function About() {
       id="about"
       className="py-32 bg-[#0a0a0a] relative overflow-hidden"
     >
-      {/* Background effects - plus vivant */}
       <div className="absolute inset-0">
         <div className="absolute top-0 right-0 w-full h-full bg-gradient-to-bl from-blue-950/25 via-transparent to-indigo-950/25"></div>
         
-        {/* Animated orbs */}
         <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-500/15 rounded-full blur-3xl animate-blob"></div>
         <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-indigo-500/15 rounded-full blur-3xl animate-blob animation-delay-2000"></div>
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-purple-500/10 rounded-full blur-3xl animate-blob animation-delay-4000"></div>
         
-        {/* Additional floating elements */}
         <div className="absolute top-20 right-20 w-32 h-32 bg-cyan-500/10 rounded-full blur-2xl animate-pulse"></div>
         <div className="absolute bottom-20 left-20 w-32 h-32 bg-pink-500/10 rounded-full blur-2xl animate-pulse animation-delay-2000"></div>
       </div>
       
-      {/* Animated grid pattern */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff06_1px,transparent_1px),linear-gradient(to_bottom,#ffffff06_1px,transparent_1px)] bg-[size:24px_24px]"></div>
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
@@ -96,10 +92,8 @@ export default function About() {
             }`}
           >
             <div className="rounded-3xl bg-gradient-to-br from-slate-900/90 to-slate-800/90 border border-slate-800 p-8 relative overflow-hidden backdrop-blur-sm">
-              {/* Background gradient effect */}
               <div className="absolute inset-0 bg-gradient-to-br from-blue-500/10 via-indigo-500/10 to-purple-500/10 opacity-50"></div>
               
-              {/* Stats grid */}
               <div className="relative z-10 space-y-6">
                 <h3 className="text-2xl font-bold text-white mb-6">Quick Stats</h3>
                 <div className="space-y-4">
@@ -117,7 +111,6 @@ export default function About() {
                   ))}
                 </div>
                 
-                {/* Additional info card */}
                 <div 
                   className={`mt-6 p-4 rounded-xl bg-gradient-to-br from-blue-500/10 to-indigo-500/10 border border-blue-500/20 backdrop-blur-sm transition-all duration-500 ${
                     isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'

@@ -17,7 +17,6 @@ export default function ThemeToggle() {
       className="relative w-9 h-9 rounded-lg bg-slate-100 dark:bg-slate-900 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300 flex items-center justify-center"
       aria-label={`Basculer vers le mode ${theme === 'dark' ? 'clair' : 'sombre'}`}
     >
-      {/* Icône soleil (light mode) */}
       <svg
         className={`w-4 h-4 text-slate-900 absolute transition-all duration-300 ${
           theme === 'light' ? 'opacity-100 rotate-0 scale-100' : 'opacity-0 rotate-90 scale-0'
@@ -32,7 +31,6 @@ export default function ThemeToggle() {
         />
       </svg>
 
-      {/* Icône lune (dark mode) */}
       <svg
         className={`w-4 h-4 text-white absolute transition-all duration-300 ${
           theme === 'dark' ? 'opacity-100 rotate-0 scale-100' : 'opacity-0 -rotate-90 scale-0'

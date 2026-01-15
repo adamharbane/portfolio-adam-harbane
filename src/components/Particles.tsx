@@ -24,12 +24,11 @@ export default function Particles() {
       color: string;
     }> = [];
 
-    // Créer les particules avec différentes couleurs
     const colors = [
-      'rgba(59, 130, 246, 0.6)', // blue-500
-      'rgba(99, 102, 241, 0.6)', // indigo-500
-      'rgba(139, 92, 246, 0.6)', // purple-500
-      'rgba(6, 182, 212, 0.6)',  // cyan-500
+      'rgba(59, 130, 246, 0.6)',
+      'rgba(99, 102, 241, 0.6)',
+      'rgba(139, 92, 246, 0.6)',
+      'rgba(6, 182, 212, 0.6)',
     ];
 
     for (let i = 0; i < 80; i++) {
@@ -49,15 +48,12 @@ export default function Particles() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
       particles.forEach((particle, i) => {
-        // Mettre à jour la position
         particle.x += particle.vx;
         particle.y += particle.vy;
 
-        // Rebondir sur les bords
         if (particle.x < 0 || particle.x > canvas.width) particle.vx *= -1;
         if (particle.y < 0 || particle.y > canvas.height) particle.vy *= -1;
 
-        // Dessiner la particule avec glow
         ctx.beginPath();
         ctx.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
         ctx.fillStyle = particle.color;
@@ -65,7 +61,6 @@ export default function Particles() {
         ctx.shadowColor = particle.color;
         ctx.fill();
 
-        // Dessiner les lignes entre particules proches
         particles.slice(i + 1).forEach((otherParticle) => {
           const dx = particle.x - otherParticle.x;
           const dy = particle.y - otherParticle.y;
